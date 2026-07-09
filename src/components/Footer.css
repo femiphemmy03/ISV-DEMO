@@ -1,0 +1,13 @@
+.site-footer { background:var(--ink); color:rgba(255,255,255,.75); margin-top:64px; }
+.ftr-inner { display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; gap:32px; padding:56px 20px 40px; }
+.ftr-brand p { color:rgba(255,255,255,.6); font-size:.88rem; line-height:1.6; max-width:240px; margin:14px 0 18px; }
+.ftr-socials { display:flex; gap:10px; }
+.ftr-socials a { width:32px; height:32px; border:1px solid rgba(255,255,255,.18); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:.7rem; font-weight:700; }
+.ftr-col h4 { font-size:.7rem; font-weight:700; letter-spacing:.15em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; font-family:var(--font-body); }
+.ftr-col ul { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+.ftr-col a { color:rgba(255,255,255,.7); font-size:.88rem; transition:color .15s; }
+.ftr-col a:hover { color:#fff; }
+.ftr-col li { font-size:.88rem; }
+.ftr-bottom { border-top:1px solid rgba(255,255,255,.1); padding:18px 20px; display:flex; justify-content:space-between; font-size:.76rem; color:rgba(255,255,255,.45); flex-wrap:wrap; gap:8px; }
+@media(max-width:760px){ .ftr-inner { grid-template-columns:1fr 1fr; } .ftr-brand { grid-column:1/-1; } }
+@media(max-width:480px){ .ftr-inner { grid-template-columns:1fr; } }

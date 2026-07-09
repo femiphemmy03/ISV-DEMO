@@ -1,0 +1,33 @@
+export const categories = [
+  { id: 'laptops',    name: 'Laptops',          icon: '💻' },
+  { id: 'phones',     name: 'Smartphones',       icon: '📱' },
+  { id: 'printers',   name: 'Printers',          icon: '🖨️' },
+  { id: 'desktops',   name: 'Desktop Computers', icon: '🖥️' },
+  { id: 'projectors', name: 'Projectors',        icon: '📽️' },
+  { id: 'accessories',name: 'Accessories',       icon: '🔌' },
+];
+
+export const products = [
+  { id:1,  name:'HP EliteBook 840 G8',     category:'laptops',     price:285000, unit:'Core i5 / 8GB / 256GB SSD',   description:'Business-grade laptop with 14" FHD display, Intel Core i5 11th gen, 8GB RAM, 256GB SSD. Slim, durable and fast.', img:'💻' },
+  { id:2,  name:'Dell Inspiron 15 3000',   category:'laptops',     price:210000, unit:'Core i3 / 8GB / 512GB SSD',   description:'Reliable everyday laptop. 15.6" HD screen, 8GB RAM, 512GB SSD storage. Great for school and office use.', img:'💻' },
+  { id:3,  name:'Lenovo ThinkPad E14',     category:'laptops',     price:260000, unit:'Ryzen 5 / 16GB / 512GB SSD',  description:'Legendary ThinkPad build quality. AMD Ryzen 5, 16GB RAM, 512GB SSD. Excellent battery life.', img:'💻' },
+  { id:4,  name:'Apple MacBook Air M2',    category:'laptops',     price:890000, unit:'M2 Chip / 8GB / 256GB SSD',   description:'Apple silicon performance in an ultra-thin fanless design. M2 chip, 8GB RAM, 256GB SSD. 18-hr battery.', img:'💻' },
+  { id:5,  name:'iPhone 15 Pro',           category:'phones',      price:820000, unit:'256GB / Titanium',             description:"Apple's flagship phone. 48MP camera system, A17 Pro chip, USB-C, titanium build. Available in multiple colours.", img:'📱' },
+  { id:6,  name:'Samsung Galaxy S24',      category:'phones',      price:520000, unit:'8GB / 256GB',                  description:'Android powerhouse with Galaxy AI. 50MP triple camera, Snapdragon 8 Gen 3, brilliant AMOLED display.', img:'📱' },
+  { id:7,  name:'Tecno Phantom X2 Pro',    category:'phones',      price:195000, unit:'12GB / 256GB',                 description:'Premium Tecno flagship. 6.8" AMOLED, 60MP retractable portrait lens, 5160mAh battery. Nigerian favourite.', img:'📱' },
+  { id:8,  name:'Infinix Note 40 Pro',     category:'phones',      price:115000, unit:'8GB / 256GB',                  description:'Feature-packed at a great price. 108MP camera, 100W fast charging, 6.78" AMOLED display.', img:'📱' },
+  { id:9,  name:'HP DeskJet 2331',         category:'printers',    price:45000,  unit:'Print / Scan / Copy',           description:'Compact all-in-one inkjet for home use. USB connectivity, up to 7.5ppm print speed. Easy to set up.', img:'🖨️' },
+  { id:10, name:'Canon PIXMA G3420',       category:'printers',    price:85000,  unit:'WiFi / MegaTank / Colour',      description:'High-yield ink tank printer. WiFi-enabled, print-scan-copy, up to 4,500 colour pages per refill bottle.', img:'🖨️' },
+  { id:11, name:'Epson EcoTank L3250',     category:'printers',    price:95000,  unit:'WiFi / Eco Tank / A4',          description:'Ultra-low cost printing. Refillable ink tank, WiFi + USB, compatible with Windows and Mac.', img:'🖨️' },
+  { id:12, name:'HP ProDesk 400 G7',       category:'desktops',    price:230000, unit:'Core i5 / 8GB / 1TB HDD',       description:'Compact office desktop. Intel Core i5 10th gen, 8GB RAM, 1TB HDD. Tower form factor with multiple ports.', img:'🖥️' },
+  { id:13, name:'Dell OptiPlex 3080',      category:'desktops',    price:210000, unit:'Core i3 / 8GB / 500GB SSD',     description:'Reliable business desktop. Small form factor, Core i3 10th gen, 8GB RAM, fast SSD. Great for offices.', img:'🖥️' },
+  { id:14, name:'Custom Gaming Desktop',   category:'desktops',    price:380000, unit:'Core i7 / 16GB / RTX 3060',     description:'ISV-assembled gaming rig. Intel Core i7, 16GB RAM, RTX 3060 GPU, 1TB SSD. Built to your exact spec.', img:'🖥️' },
+  { id:15, name:'Epson EB-E01',            category:'projectors',  price:135000, unit:'3LCD / 3300 Lumens / XGA',       description:'Bright and reliable classroom & office projector. 3300 lumens, VGA/HDMI, 6000-hr lamp life.', img:'📽️' },
+  { id:16, name:'BenQ MH560',             category:'projectors',  price:185000, unit:'Full HD 1080p / 4000 Lumens',    description:'Full HD boardroom projector. 4000 lumens, smart eco mode, HDMI x2. Sharp, vivid images every time.', img:'📽️' },
+  { id:17, name:'ViewSonic PA503W',        category:'projectors',  price:120000, unit:'WXGA / 3800 Lumens',             description:'Budget-friendly yet bright. WXGA 1280×800, 3800 lumens, superEco mode for low running costs.', img:'📽️' },
+  { id:18, name:'Logitech MK235 Combo',    category:'accessories', price:12500,  unit:'Wireless Keyboard + Mouse',      description:'Reliable wireless keyboard and mouse combo. 2.4GHz, spill-resistant, up to 36 months battery life.', img:'🔌' },
+  { id:19, name:'Samsung 1TB SSD T7',      category:'accessories', price:38000,  unit:'USB 3.2 Portable SSD',           description:'Compact portable SSD. 1050MB/s read speed, shock-resistant, password protection. Fits in your palm.', img:'🔌' },
+  { id:20, name:'TP-Link TL-WR941HP',      category:'accessories', price:18500,  unit:'WiFi Router / 450Mbps',          description:'High-power 450Mbps router with 3 external antennas. Wide coverage, ideal for home and office.', img:'🔌' },
+  { id:21, name:'Dell 24" Monitor P2422H', category:'accessories', price:95000,  unit:'Full HD IPS / HDMI / 60Hz',      description:'24" Full HD IPS monitor, 1920×1080, HDMI+VGA+DP ports, ultra-thin bezels. Crisp and colour-accurate.', img:'🔌' },
+  { id:22, name:'Targus 15.6" Laptop Bag', category:'accessories', price:8500,   unit:'Water-resistant / Padded',       description:'Slim professional laptop bag. Fits up to 15.6", padded compartment, water-resistant exterior.', img:'🔌' },
+];

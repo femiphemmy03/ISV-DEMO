@@ -1,0 +1,12 @@
+.pcard { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; transition:transform .18s,box-shadow .18s; }
+.pcard:hover { transform:translateY(-4px); box-shadow:0 14px 32px -16px rgba(14,14,26,.2); }
+.pcard-img-wrap { display:block; aspect-ratio:1/1; background:#EEF0FF; overflow:hidden; }
+.pcard-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform .3s; }
+.pcard:hover .pcard-img-wrap img { transform:scale(1.05); }
+.pcard-body { padding:14px; display:flex; flex-direction:column; gap:4px; }
+.pcard-name { font-weight:700; font-size:.88rem; color:var(--ink); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.4em; }
+.pcard-unit { font-size:.72rem; color:var(--muted); }
+.pcard-foot { margin-top:10px; display:flex; align-items:center; justify-content:space-between; }
+.pcard-price { font-family:var(--font-display); font-weight:800; color:var(--navy); font-size:1rem; }
+.pcard-add { font-size:.75rem; padding:7px 14px; background:var(--gold-soft); color:var(--gold); }
+.pcard-add:hover { background:var(--gold); color:#fff; }

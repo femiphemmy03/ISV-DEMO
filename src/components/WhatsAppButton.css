@@ -1,0 +1,2 @@
+.wa-float { position:fixed; bottom:22px; right:22px; width:54px; height:54px; border-radius:50%; background:var(--wa); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 24px -8px rgba(37,211,102,.55); z-index:200; transition:transform .15s; }
+.wa-float:hover { transform:scale(1.07); }

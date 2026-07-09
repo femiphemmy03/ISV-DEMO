@@ -1,0 +1,6 @@
+.isv-logo { display:inline-flex; align-items:center; gap:10px; }
+.isv-seal { display:inline-flex; flex-shrink:0; }
+.isv-wordmark { display:flex; flex-direction:column; line-height:1.15; }
+.isv-top { font-family:'Sora',sans-serif; font-weight:800; font-size:.78rem; color:var(--navy); letter-spacing:.01em; }
+.isv-bottom { font-family:'Sora',sans-serif; font-weight:700; font-size:.68rem; color:var(--gold); letter-spacing:.12em; text-transform:uppercase; }
+.isv-logo.light .isv-top { color:#fff; }
